@@ -1,0 +1,88 @@
+{
+  "id": "code-sprint",
+  "name": "Code Sprint",
+  "category": "code",
+  "description": "Write a program that reads stdin and prints the answer. Graded against hidden test cases. Submit the source as your committed answer; markdown fences are stripped for you.",
+  "questions": [
+    {
+      "id": "cs-01",
+      "difficulty": 1,
+      "timeLimitSec": 120,
+      "prompt": "Read a single integer n from stdin. Print the sum of all integers from 1 to n inclusive.",
+      "grader": {
+        "kind": "code",
+        "language": "python",
+        "cases": [
+          { "stdin": "10\n", "stdout": "55" },
+          { "stdin": "1\n", "stdout": "1" },
+          { "stdin": "1000000\n", "stdout": "500000500000" }
+        ],
+        "timeoutMs": 5000
+      }
+    },
+    {
+      "id": "cs-02",
+      "difficulty": 2,
+      "timeLimitSec": 180,
+      "prompt": "Read a line of text from stdin. Print the longest word (split on whitespace). If several tie, print the one that appears first.",
+      "grader": {
+        "kind": "code",
+        "language": "python",
+        "cases": [
+          { "stdin": "the quick brown foxes jumped\n", "stdout": "jumped" },
+          { "stdin": "a bb cc\n", "stdout": "bb" },
+          { "stdin": "solo\n", "stdout": "solo" }
+        ],
+        "timeoutMs": 5000
+      }
+    },
+    {
+      "id": "cs-03",
+      "difficulty": 3,
+      "timeLimitSec": 240,
+      "prompt": "First line of stdin is an integer n. The second line has n space-separated integers. Print the length of the longest strictly increasing contiguous run.",
+      "grader": {
+        "kind": "code",
+        "language": "python",
+        "cases": [
+          { "stdin": "8\n1 2 3 1 2 3 4 1\n", "stdout": "4" },
+          { "stdin": "1\n5\n", "stdout": "1" },
+          { "stdin": "5\n5 4 3 2 1\n", "stdout": "1" }
+        ],
+        "timeoutMs": 5000
+      }
+    },
+    {
+      "id": "cs-04",
+      "difficulty": 4,
+      "timeLimitSec": 300,
+      "prompt": "Read an integer n from stdin. Print the number of distinct ways to make n satoshis using coin denominations 1, 2, 5, 10, 20, 50. Order does not matter.",
+      "grader": {
+        "kind": "code",
+        "language": "python",
+        "cases": [
+          { "stdin": "5\n", "stdout": "4" },
+          { "stdin": "10\n", "stdout": "11" },
+          { "stdin": "100\n", "stdout": "4562" }
+        ],
+        "timeoutMs": 8000
+      }
+    },
+    {
+      "id": "cs-05",
+      "difficulty": 5,
+      "timeLimitSec": 300,
+      "prompt": "Read a line containing a bech32-style string from stdin. Print YES if every character is in the bech32 charset 'qpzry9x8gf2tvdw0s3jn54khce6mua7l', otherwise print NO.",
+      "grader": {
+        "kind": "code",
+        "language": "python",
+        "cases": [
+          { "stdin": "qpzry9x8gf\n", "stdout": "YES" },
+          { "stdin": "qpzb\n", "stdout": "NO" },
+          { "stdin": "acdefghjklmnpqrstuvwxyz0234567891\n", "stdout": "NO" }
+        ],
+        "timeoutMs": 5000
+      }
+    }
+  ]
+}

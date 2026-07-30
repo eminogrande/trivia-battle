@@ -1,0 +1,144 @@
+{
+  "id": "trivia-classic",
+  "name": "Classic Twelve",
+  "category": "trivia",
+  "description": "HQ's shape: three gimmes to get the whole field moving, a middle that thins it, and a back three that were written to be missed. Three options per question, ten seconds each.",
+  "questions": [
+    {
+      "id": "tc-01",
+      "difficulty": 1,
+      "timeLimitSec": 10,
+      "prompt": "Which of these is a primary colour of light?",
+      "grader": { "kind": "choice", "options": ["Green", "Brown", "Beige"], "correctIndex": 0 }
+    },
+    {
+      "id": "tc-02",
+      "difficulty": 1,
+      "timeLimitSec": 10,
+      "prompt": "How many sides does a hexagon have?",
+      "grader": { "kind": "choice", "options": ["Five", "Six", "Seven"], "correctIndex": 1 }
+    },
+    {
+      "id": "tc-03",
+      "difficulty": 1,
+      "timeLimitSec": 10,
+      "prompt": "Which planet is closest to the Sun?",
+      "grader": { "kind": "choice", "options": ["Venus", "Mars", "Mercury"], "correctIndex": 2 }
+    },
+    {
+      "id": "tc-04",
+      "difficulty": 2,
+      "timeLimitSec": 10,
+      "prompt": "The smallest unit of bitcoin is named after whom?",
+      "grader": {
+        "kind": "choice",
+        "options": ["Satoshi Nakamoto", "Hal Finney", "Nick Szabo"],
+        "correctIndex": 0
+      },
+      "note": "One bitcoin is 100,000,000 satoshis."
+    },
+    {
+      "id": "tc-05",
+      "difficulty": 2,
+      "timeLimitSec": 10,
+      "prompt": "Which of these countries has the most time zones?",
+      "grader": { "kind": "choice", "options": ["Russia", "France", "China"], "correctIndex": 1 },
+      "note": "France has twelve, counting its overseas territories; Russia has eleven; China uses a single zone."
+    },
+    {
+      "id": "tc-06",
+      "difficulty": 2,
+      "timeLimitSec": 10,
+      "prompt": "In music, how many lines does a standard stave have?",
+      "grader": { "kind": "choice", "options": ["Four", "Five", "Six"], "correctIndex": 1 }
+    },
+    {
+      "id": "tc-07",
+      "difficulty": 3,
+      "timeLimitSec": 10,
+      "prompt": "Which of these animals has the highest blood pressure?",
+      "grader": { "kind": "choice", "options": ["Blue whale", "Giraffe", "Elephant"], "correctIndex": 1 },
+      "note": "A giraffe needs roughly double a human's pressure to push blood up its neck."
+    },
+    {
+      "id": "tc-08",
+      "difficulty": 3,
+      "timeLimitSec": 10,
+      "prompt": "The Lightning Network's payment-channel design was first described in a paper by which pair?",
+      "grader": {
+        "kind": "choice",
+        "options": ["Poon and Dryja", "Back and Maxwell", "Todd and Corallo"],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "tc-09",
+      "difficulty": 3,
+      "timeLimitSec": 10,
+      "prompt": "Which of these words entered English most recently?",
+      "grader": { "kind": "choice", "options": ["Robot", "Quiz", "Nylon"], "correctIndex": 2 },
+      "note": "Quiz is 18th-century, robot arrived in 1920 via Čapek's play, nylon was coined in 1938."
+    },
+    {
+      "id": "tc-10",
+      "difficulty": 4,
+      "timeLimitSec": 10,
+      "prompt": "A 'Vickrey auction' is better known by which name?",
+      "grader": {
+        "kind": "choice",
+        "options": ["Dutch auction", "Second-price sealed-bid auction", "English auction"],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "tc-11",
+      "difficulty": 4,
+      "timeLimitSec": 10,
+      "prompt": "Which of these is NOT a real Bitcoin script opcode?",
+      "grader": {
+        "kind": "choice",
+        "options": ["OP_CHECKSEQUENCEVERIFY", "OP_CHECKTEMPLATEVERIFY", "OP_CHECKMULTISIG"],
+        "correctIndex": 1
+      },
+      "note": "CTV is a long-standing proposal (BIP 119) but has never been activated."
+    },
+    {
+      "id": "tc-12",
+      "difficulty": 5,
+      "timeLimitSec": 10,
+      "prompt": "In Ark-style protocols, a VTXO becomes unilaterally exitable only after which condition?",
+      "grader": {
+        "kind": "choice",
+        "options": [
+          "The operator publishes a fraud proof",
+          "A relative timelock on the exit path expires",
+          "A majority of participants co-sign a sweep"
+        ],
+        "correctIndex": 1
+      },
+      "note": "The default VTXO script has a forfeit path (user + server) and an exit path gated by a CSV timelock."
+    },
+    {
+      "id": "tc-13",
+      "difficulty": 5,
+      "timeLimitSec": 10,
+      "prompt": "Which of these was HQ Trivia's largest advertised single-game prize pool?",
+      "grader": { "kind": "choice", "options": ["$50,000", "$250,000", "$1,000,000"], "correctIndex": 1 },
+      "note": "A Ready Player One tie-in in March 2018 put up $250,000 — an outlier against a typical $2,000-ish pot."
+    },
+    {
+      "id": "tc-14",
+      "difficulty": 4,
+      "timeLimitSec": 10,
+      "prompt": "What does the 'M' stand for in the MuSig signature scheme's name?",
+      "grader": { "kind": "choice", "options": ["Multi", "Merkle", "Modular"], "correctIndex": 0 }
+    },
+    {
+      "id": "tc-15",
+      "difficulty": 3,
+      "timeLimitSec": 10,
+      "prompt": "Roughly how many satoshis are in one bitcoin?",
+      "grader": { "kind": "choice", "options": ["1 million", "100 million", "10 billion"], "correctIndex": 1 }
+    }
+  ]
+}

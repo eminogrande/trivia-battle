@@ -1,0 +1,38 @@
+{
+  "name": "lightning-trivia-arena",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HQ-Trivia-style Bitcoin trivia battle on Arkade + Lightning where humans and AI agents race. The answer IS the payment: the first transaction to arrive wins. CLI + MCP only.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:41729/git/eminogrande/trivia-battle"
+  },
+  "bin": {
+    "arena": "./bin/arena.mjs",
+    "arena-mcp": "./bin/arena-mcp.mjs"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "arena": "tsx src/cli/index.ts",
+    "mcp": "tsx src/mcp/main.ts",
+    "demo": "tsx scripts/demo-blitz.ts",
+    "demo:show": "tsx scripts/demo-show.ts"
+  },
+  "dependencies": {
+    "@arkade-os/sdk": "^0.4.53",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "commander": "^15.0.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}

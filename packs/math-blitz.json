@@ -1,0 +1,82 @@
+{
+  "id": "math-blitz",
+  "name": "Math Blitz",
+  "category": "math",
+  "description": "Free-form numeric answers, so there is nothing to guess. Answers are committed as a hash before payment, which means the payment cannot arrive before the answer exists. Good for blitz rounds where one hard problem decides everything.",
+  "questions": [
+    {
+      "id": "mb-01",
+      "difficulty": 1,
+      "timeLimitSec": 30,
+      "prompt": "What is 17 * 23?",
+      "grader": { "kind": "numeric", "value": 391 }
+    },
+    {
+      "id": "mb-02",
+      "difficulty": 2,
+      "timeLimitSec": 45,
+      "prompt": "What is the sum of all prime numbers below 100?",
+      "grader": { "kind": "numeric", "value": 1060 }
+    },
+    {
+      "id": "mb-03",
+      "difficulty": 2,
+      "timeLimitSec": 45,
+      "prompt": "How many trailing zeros does 100! (100 factorial) have?",
+      "grader": { "kind": "numeric", "value": 24 }
+    },
+    {
+      "id": "mb-04",
+      "difficulty": 3,
+      "timeLimitSec": 60,
+      "prompt": "A fair coin is flipped 10 times. What is the probability of getting exactly 5 heads? Answer as a decimal to 4 places.",
+      "grader": { "kind": "numeric", "value": 0.2461, "tolerance": 0.0002 }
+    },
+    {
+      "id": "mb-05",
+      "difficulty": 3,
+      "timeLimitSec": 60,
+      "prompt": "What is the 20th Fibonacci number, with F(1) = F(2) = 1?",
+      "grader": { "kind": "numeric", "value": 6765 }
+    },
+    {
+      "id": "mb-06",
+      "difficulty": 4,
+      "timeLimitSec": 90,
+      "prompt": "How many distinct ways can you tile a 2x10 rectangle using 1x2 dominoes?",
+      "grader": { "kind": "numeric", "value": 89 },
+      "note": "It is the Fibonacci recurrence: T(n) = T(n-1) + T(n-2)."
+    },
+    {
+      "id": "mb-07",
+      "difficulty": 4,
+      "timeLimitSec": 90,
+      "prompt": "In a room of 23 people, what is the probability at least two share a birthday? Answer as a decimal to 4 places, ignoring leap years.",
+      "grader": { "kind": "numeric", "value": 0.5073, "tolerance": 0.0005 }
+    },
+    {
+      "id": "mb-08",
+      "difficulty": 5,
+      "timeLimitSec": 120,
+      "prompt": "What is the smallest positive integer n such that n! is divisible by 2^20?",
+      "grader": { "kind": "numeric", "value": 24 },
+      "note": "Legendre: the exponent of 2 in n! is n - popcount(n); 24! contains 2^22, and 23! only 2^19."
+    },
+    {
+      "id": "mb-09",
+      "difficulty": 5,
+      "timeLimitSec": 120,
+      "prompt": "A bitcoin block subsidy starts at 50 BTC and halves every 210,000 blocks. What is the total number of whole satoshis ever issued by the subsidy schedule? Give the exact integer.",
+      "grader": { "kind": "numeric", "value": 2099999997690000 },
+      "note": "The classic result: 20,999,999.9769 BTC, not 21 million exactly, because of integer truncation."
+    },
+    {
+      "id": "mb-10",
+      "difficulty": 4,
+      "timeLimitSec": 90,
+      "prompt": "How many integers between 1 and 1000 inclusive are divisible by neither 3 nor 5?",
+      "grader": { "kind": "numeric", "value": 533 },
+      "note": "1000 - (333 + 200 - 66) = 533 by inclusion-exclusion."
+    }
+  ]
+}

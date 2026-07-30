@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.arena/
+*.tsbuildinfo
+
+# House key material must never be committed: the Arkade seed controls the pot and
+# the log key signs every receipt and player key.
+house-seed
+house-wallet.json
+log-key
